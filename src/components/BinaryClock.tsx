@@ -16,6 +16,7 @@ interface BinaryClockProps {
   orientation?: Orientation;
   brightness?: number;
   roundness?: number;
+  spacing?: number;
   showHints?: boolean;
 }
 
@@ -23,6 +24,7 @@ const DEFAULTS = {
   orientation: Orientation.Landscape,
   brightness: 1,
   roundness: 1,
+  spacing: 1,
   showHints: false,
 };
 
@@ -46,6 +48,7 @@ const LandscapeClock: React.FC<BinaryClockProps> = props => {
         digit={digits[0]}
         brightness={props.brightness}
         roundness={props.roundness}
+        spacing={props.spacing}
         showHints={props.showHints}
       />
       <BinaryDigit
@@ -53,6 +56,7 @@ const LandscapeClock: React.FC<BinaryClockProps> = props => {
         digit={digits[1]}
         brightness={props.brightness}
         roundness={props.roundness}
+        spacing={props.spacing}
         showHints={props.showHints}
       />
       <BinaryDigit
@@ -60,6 +64,7 @@ const LandscapeClock: React.FC<BinaryClockProps> = props => {
         digit={digits[2]}
         brightness={props.brightness}
         roundness={props.roundness}
+        spacing={props.spacing}
         showHints={props.showHints}
       />
       <BinaryDigit
@@ -67,6 +72,7 @@ const LandscapeClock: React.FC<BinaryClockProps> = props => {
         digit={digits[3]}
         brightness={props.brightness}
         roundness={props.roundness}
+        spacing={props.spacing}
         showHints={props.showHints}
       />
       <BinaryDigit
@@ -74,6 +80,7 @@ const LandscapeClock: React.FC<BinaryClockProps> = props => {
         digit={digits[4]}
         brightness={props.brightness}
         roundness={props.roundness}
+        spacing={props.spacing}
         showHints={props.showHints}
       />
       <BinaryDigit
@@ -81,6 +88,7 @@ const LandscapeClock: React.FC<BinaryClockProps> = props => {
         digit={digits[5]}
         brightness={props.brightness}
         roundness={props.roundness}
+        spacing={props.spacing}
         showHints={props.showHints}
       />
     </View>
@@ -96,6 +104,7 @@ const PortraitClock: React.FC<BinaryClockProps> = props => {
         digit={digits[0]}
         brightness={props.brightness}
         roundness={props.roundness}
+        spacing={props.spacing}
         showHints={props.showHints}
       />
       <BinaryDigit
@@ -103,6 +112,7 @@ const PortraitClock: React.FC<BinaryClockProps> = props => {
         digit={digits[1]}
         brightness={props.brightness}
         roundness={props.roundness}
+        spacing={props.spacing}
         showHints={props.showHints}
       />
       <BinaryDigit
@@ -110,6 +120,7 @@ const PortraitClock: React.FC<BinaryClockProps> = props => {
         digit={digits[2]}
         brightness={props.brightness}
         roundness={props.roundness}
+        spacing={props.spacing}
         showHints={props.showHints}
       />
     </View>

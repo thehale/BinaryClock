@@ -14,6 +14,7 @@ export default function SettingsScrollView() {
   const [settings, updateSettings, resetToDefaults] = useSettings('SettingsScrollView');
   const brightnessString = `${Math.round(settings.brightness * 100)}%`;
   const roundnessString = `${Math.round(settings.roundness * 100)}%`;
+  const spacingString = `${Math.round(settings.spacing * 100)}%`;
   return (
     <ScrollView contentContainerStyle={styles.contentContainer}>
       <SettingBoolean
@@ -33,6 +34,12 @@ export default function SettingsScrollView() {
         initialValue={settings.roundness}
         onValueChange={value => updateSettings({ roundness: value })}
         caption={roundnessString}
+      />
+      <SettingRange
+        title="Spacing"
+        initialValue={settings.spacing}
+        onValueChange={value => updateSettings({ spacing: value })}
+        caption={spacingString}
       />
       <Button title="Reset" onPress={resetToDefaults}/>
     </ScrollView>

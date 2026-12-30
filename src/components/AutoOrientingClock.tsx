@@ -40,6 +40,7 @@ export default function AutoOrientingClock({ lastAspectUpdate }: { lastAspectUpd
           orientation={orientation}
           brightness={settings.brightness}
           roundness={settings.roundness}
+          spacing={settings.spacing}
           showHints={settings.showHints}
         />
       )}

@@ -24,6 +24,14 @@ export const settings = {
 		read: async () => Number(await KVStore.read('roundness', '1'))
 	} satisfies Setting<number>,
 
+	/** `0`% to `100`% spacing (e.g. `0.5` is 50% spacing) */
+	spacing: {
+		default: 1,
+		validate: (value: number) => value >= 0 && value <= 1,
+		update: async (value: number) => KVStore.put('spacing', value.toString()),
+		read: async () => Number(await KVStore.read('spacing', '1'))
+	} satisfies Setting<number>,
+
 	/** `true` shows the value of each dot, `false` does not. */
 	showHints: {
 		default: false as boolean,
