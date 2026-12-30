@@ -14,12 +14,14 @@ interface BinaryDigitProps {
   digit: BinaryDigitType;
   brightness?: number;
   roundness?: number;
+  spacing?: number;
   showHints?: boolean;
 }
 
 const DEFAULTS = {
   brightness: 1,
   roundness: 1,
+  spacing: 1,
   showHints: false,
 };
 
@@ -38,6 +40,7 @@ const FourDigit: React.FC<BinaryDigitProps> = props => {
   const settings = {
     brightness: props.brightness,
     roundness: props.roundness,
+    spacing: props.spacing,
     showHints: props.showHints,
   };
   return (
@@ -59,6 +62,7 @@ const SixDigit: React.FC<BinaryDigitProps> = props => {
   const settings = {
     brightness: props.brightness,
     roundness: props.roundness,
+    spacing: props.spacing,
     showHints: props.showHints,
   };
   return (

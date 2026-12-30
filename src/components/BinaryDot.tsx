@@ -13,16 +13,19 @@ interface BinaryDotProps {
   bit: BinaryBit;
   brightness?: number;
   roundness?: number;
+  spacing?: number;
   showHints?: boolean;
 }
 
 const DEFAULTS = {
   brightness: 1,
   roundness: 1,
+  spacing: 1,
   showHints: false,
 };
 
 const FULL_ROUNDNESS_RADIUS = 30;
+const FULL_SPACING_MARGIN = 15;
 
 const BinaryDot: React.FC<BinaryDotProps> = args => {
   const props = {...DEFAULTS, ...args};
@@ -32,6 +35,7 @@ const BinaryDot: React.FC<BinaryDotProps> = args => {
   const overrides: ViewStyle = {
     opacity: props.brightness * active_modifier * visible_modifier,
     borderRadius: props.roundness * FULL_ROUNDNESS_RADIUS,
+    margin: `${props.spacing * FULL_SPACING_MARGIN}%`,
   };
 
   return (
@@ -47,7 +51,6 @@ const BinaryDot: React.FC<BinaryDotProps> = args => {
 
 const styles = StyleSheet.create({
   dot: {
-    margin: '15%',
     flex: 1,
     aspectRatio: 1,
     maxWidth: 60,
